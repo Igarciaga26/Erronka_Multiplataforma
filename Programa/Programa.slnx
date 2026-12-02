@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Bezeroa/Bezeroa.csproj" />
+  <Project Path="Zerbitzaria/Zerbitzaria.csproj" />
+</Solution>
