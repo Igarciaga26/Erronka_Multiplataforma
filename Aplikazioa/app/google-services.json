@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586078378539",
+    "project_id": "kripta-3f9da",
+    "storage_bucket": "kripta-3f9da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586078378539:android:d31a9fdc0644e3423ce86e",
+        "android_client_info": {
+          "package_name": "com.android.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZtUTOIL9BoN4htojXt9-3fmytTO7_als"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

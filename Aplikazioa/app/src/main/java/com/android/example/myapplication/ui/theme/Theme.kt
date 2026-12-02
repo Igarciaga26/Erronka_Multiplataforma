@@ -1,6 +1,5 @@
 package com.android.example.myapplication.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -9,35 +8,65 @@ import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
-)
+// Paleta
+private val Pergamino = Color(0xFFF1D39F)      // Fondo general
+private val Arena = Color(0xFFE3BF87)          // Paneles
+private val Cobre = Color(0xFF9B5420)          // Botones principales / texto secundario
+private val MarronQuemado = Color(0xFF783510)  // Hover de botones
+private val MarronOscuro = Color(0xFF54270C)   // Texto principal
+private val Ocre = Color(0xFFD2A363)           // Bordes
+private val Tinta = Color(0xFF35190B)          // Elementos destacados
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
+    primary = Cobre,
+    onPrimary = Pergamino,
+    primaryContainer = MarronQuemado,
+    onPrimaryContainer = Pergamino,
+    secondary = MarronQuemado,
+    onSecondary = Pergamino,
+    tertiary = Tinta,
+    onTertiary = Pergamino,
+    tertiaryContainer = Tinta,
+    onTertiaryContainer = Pergamino,
+    background = Pergamino,
+    onBackground = MarronOscuro,
+    surface = Arena,
+    onSurface = MarronOscuro,
+    surfaceVariant = Arena,
+    onSurfaceVariant = Cobre,
+    outline = Ocre,
+    outlineVariant = Ocre
+)
 
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+private val DarkColorScheme = darkColorScheme(
+    primary = Ocre,
+    onPrimary = Tinta,
+    primaryContainer = Cobre,
+    onPrimaryContainer = Pergamino,
+    secondary = Cobre,
+    onSecondary = Pergamino,
+    tertiary = Arena,
+    onTertiary = Tinta,
+    tertiaryContainer = MarronQuemado,
+    onTertiaryContainer = Pergamino,
+    background = Tinta,
+    onBackground = Pergamino,
+    surface = MarronOscuro,
+    onSurface = Pergamino,
+    surfaceVariant = MarronOscuro,
+    onSurfaceVariant = Ocre,
+    outline = Cobre,
+    outlineVariant = Cobre
 )
 
 @Composable
 fun MyApplicationTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    // Desactivado para que se use la paleta propia (en Android 12+ la sobrescribiría)
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
