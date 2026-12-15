@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="kripta-isotipo.png" />
+    <None Remove="kripta-logo-nombre.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="kripta-isotipo.png" />
+    <Resource Include="kripta-logo-nombre.png" />
+  </ItemGroup>
+
+</Project>

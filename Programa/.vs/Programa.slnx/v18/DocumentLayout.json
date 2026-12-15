@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{12785956-8DF2-40DF-54CB-B79826485BCE}|Bezeroa\\Bezeroa.csproj|c:\\ander\\erronka_multiplataforma\\programa\\bezeroa\\bezeroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{12785956-8DF2-40DF-54CB-B79826485BCE}|Bezeroa\\Bezeroa.csproj|solutionrelative:bezeroa\\bezeroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|c:\\ander\\erronka_multiplataforma\\programa\\intefazea\\menu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|solutionrelative:intefazea\\menu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|c:\\ander\\erronka_multiplataforma\\programa\\intefazea\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|solutionrelative:intefazea\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|c:\\ander\\erronka_multiplataforma\\programa\\intefazea\\menu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|solutionrelative:intefazea\\menu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|c:\\ander\\erronka_multiplataforma\\programa\\intefazea\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|solutionrelative:intefazea\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|c:\\ander\\erronka_multiplataforma\\programa\\intefazea\\erregistroa.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CED92DC3-3191-4F55-AF66-44B0180C9751}|Intefazea\\Intefazea.csproj|solutionrelative:intefazea\\erregistroa.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B00502B6-AE2D-1FFE-74D5-3647D4B8EBD4}|Zerbitzaria\\Zerbitzaria.csproj|c:\\ander\\erronka_multiplataforma\\programa\\zerbitzaria\\zerbitzaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B00502B6-AE2D-1FFE-74D5-3647D4B8EBD4}|Zerbitzaria\\Zerbitzaria.csproj|solutionrelative:zerbitzaria\\zerbitzaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12785956-8DF2-40DF-54CB-B79826485BCE}|Bezeroa\\Bezeroa.csproj|c:\\ander\\erronka_multiplataforma\\programa\\bezeroa\\bezeroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12785956-8DF2-40DF-54CB-B79826485BCE}|Bezeroa\\Bezeroa.csproj|solutionrelative:bezeroa\\bezeroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +38,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Intefazea\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Intefazea\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:25:02.794Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Menu.xaml",
+              "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\Menu.xaml",
+              "RelativeDocumentMoniker": "Intefazea\\Menu.xaml",
+              "ToolTip": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\Menu.xaml",
+              "RelativeToolTip": "Intefazea\\Menu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T09:39:55.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Menu.xaml.cs",
+              "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\Menu.xaml.cs",
+              "RelativeDocumentMoniker": "Intefazea\\Menu.xaml.cs",
+              "ToolTip": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\Menu.xaml.cs",
+              "RelativeToolTip": "Intefazea\\Menu.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:25:22.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Intefazea\\MainWindow.xaml",
+              "ToolTip": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\MainWindow.xaml",
+              "RelativeToolTip": "Intefazea\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T10:33:14.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Erregistroa.xaml",
+              "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\Erregistroa.xaml",
+              "RelativeDocumentMoniker": "Intefazea\\Erregistroa.xaml",
+              "ToolTip": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Intefazea\\Erregistroa.xaml",
+              "RelativeToolTip": "Intefazea\\Erregistroa.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T10:31:35.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Bezeroa.cs",
               "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Bezeroa\\Bezeroa.cs",
               "RelativeDocumentMoniker": "Bezeroa\\Bezeroa.cs",
@@ -30,12 +110,11 @@
               "RelativeToolTip": "Bezeroa\\Bezeroa.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T08:41:41.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T08:41:41.654Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Zerbitzaria.cs",
               "DocumentMoniker": "C:\\Ander\\Erronka_Multiplataforma\\Programa\\Zerbitzaria\\Zerbitzaria.cs",
               "RelativeDocumentMoniker": "Zerbitzaria\\Zerbitzaria.cs",
@@ -43,8 +122,7 @@
               "RelativeToolTip": "Zerbitzaria\\Zerbitzaria.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T08:40:54.698Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T08:40:54.698Z"
             }
           ]
         }
