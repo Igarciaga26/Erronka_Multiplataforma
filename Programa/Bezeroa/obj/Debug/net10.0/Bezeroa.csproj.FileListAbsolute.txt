@@ -1,0 +1,15 @@
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\bin\Debug\net10.0\Bezeroa.exe
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\bin\Debug\net10.0\Bezeroa.deps.json
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\bin\Debug\net10.0\Bezeroa.runtimeconfig.json
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\bin\Debug\net10.0\Bezeroa.dll
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\bin\Debug\net10.0\Bezeroa.pdb
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.AssemblyInfoInputs.cache
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.AssemblyInfo.cs
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.csproj.CoreCompileInputs.cache
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.sourcelink.json
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.dll
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\refint\Bezeroa.dll
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.pdb
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\Bezeroa.genruntimeconfig.cache
+C:\Ander\Erronka_Multiplataforma\Programa\Bezeroa\obj\Debug\net10.0\ref\Bezeroa.dll

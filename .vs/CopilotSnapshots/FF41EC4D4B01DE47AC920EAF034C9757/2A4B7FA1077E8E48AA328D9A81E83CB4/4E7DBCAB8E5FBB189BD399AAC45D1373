@@ -1,0 +1,100 @@
+﻿<Window x:Class="Intefazea.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kripta" Height="700" Width="600"
+        WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource Pergamino}">
+
+    <Window.Resources>
+        <!-- Paleta -->
+        <SolidColorBrush x:Key="Pergamino" Color="#F1D39F"/>
+        <SolidColorBrush x:Key="Arena" Color="#E3BF87"/>
+        <SolidColorBrush x:Key="Cobre" Color="#9B5420"/>
+        <SolidColorBrush x:Key="MarronQuemado" Color="#783510"/>
+        <SolidColorBrush x:Key="MarronOscuro" Color="#54270C"/>
+        <SolidColorBrush x:Key="Ocre" Color="#D2A363"/>
+        <SolidColorBrush x:Key="Tinta" Color="#35190B"/>
+
+        <!-- Campos de texto y contraseña -->
+        <Style x:Key="Campo" TargetType="Control">
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Padding" Value="8,0"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Background" Value="{StaticResource Pergamino}"/>
+            <Setter Property="Foreground" Value="{StaticResource MarronOscuro}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Ocre}"/>
+            <Setter Property="BorderThickness" Value="2"/>
+        </Style>
+
+        <!-- Botón principal -->
+        <Style x:Key="BotonPrincipal" TargetType="Button">
+            <Setter Property="Height" Value="46"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Background" Value="{StaticResource Cobre}"/>
+            <Setter Property="Foreground" Value="{StaticResource Pergamino}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="borde" Background="{TemplateBinding Background}" CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="borde" Property="Background" Value="{StaticResource MarronQuemado}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Botón secundario -->
+        <Style x:Key="BotonSecundario" TargetType="Button">
+            <Setter Property="Height" Value="46"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="{StaticResource Tinta}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="borde" Background="{TemplateBinding Background}"
+                                BorderBrush="{StaticResource Cobre}" BorderThickness="2" CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="borde" Property="Background" Value="{StaticResource Ocre}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <!-- Panel central -->
+        <Border Width="340" Padding="25" VerticalAlignment="Center" HorizontalAlignment="Center"
+                Background="{StaticResource Arena}"
+                BorderBrush="{StaticResource Ocre}" BorderThickness="2" CornerRadius="10">
+
+            <StackPanel>
+                <Image Source="/kripta-logo-nombre.png" Height="180" Margin="0,0,0,25"/>
+
+                <TextBlock Text="Erabiltzailea" Foreground="{StaticResource Cobre}" FontSize="14" Margin="0,0,0,4"/>
+                <TextBox x:Name="tb_user" Style="{StaticResource Campo}" CaretBrush="{StaticResource Tinta}"/>
+
+                <TextBlock Text="Pasahitza" Foreground="{StaticResource Cobre}" FontSize="14" Margin="0,15,0,4"/>
+                <PasswordBox x:Name="tb_password" Style="{StaticResource Campo}" CaretBrush="{StaticResource Tinta}"/>
+
+                <Button x:Name="bt_saioa_hasi" Content="Saioa Hasi" Margin="0,25,0,0"
+                        Style="{StaticResource BotonPrincipal}" Click="bt_saioa_hasi_Click"/>
+                <Button x:Name="bt_erregistratu" Content="Erregistratu" Margin="0,12,0,0"
+                        Style="{StaticResource BotonSecundario}"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

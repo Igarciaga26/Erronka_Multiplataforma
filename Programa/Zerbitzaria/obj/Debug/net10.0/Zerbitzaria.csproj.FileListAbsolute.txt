@@ -1,0 +1,15 @@
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\bin\Debug\net10.0\Zerbitzaria.exe
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\bin\Debug\net10.0\Zerbitzaria.deps.json
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\bin\Debug\net10.0\Zerbitzaria.runtimeconfig.json
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\bin\Debug\net10.0\Zerbitzaria.dll
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\bin\Debug\net10.0\Zerbitzaria.pdb
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.AssemblyInfoInputs.cache
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.AssemblyInfo.cs
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.csproj.CoreCompileInputs.cache
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.sourcelink.json
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.dll
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\refint\Zerbitzaria.dll
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.pdb
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\Zerbitzaria.genruntimeconfig.cache
+C:\Ander\Erronka_Multiplataforma\Programa\Zerbitzaria\obj\Debug\net10.0\ref\Zerbitzaria.dll
